@@ -1,4 +1,12 @@
-Questions:
+### Project Implementation
+
+We will be implementing the [MEAN](https://en.wikipedia.org/wiki/MEAN_(software_bundle)) stack to implement our project. The Client will be done in [Ionic 2](http://ionicframework.com/) which uses [AngularJS](https://angular.io/) to create hybrid web/mobile apps for Android, iOS, and web. The Backend/Server will be using [Node.js](https://nodejs.org/en/) and  [Express](https://expressjs.com/) to perform logic for all of our routes, and use [PassportJS](http://passportjs.org/) for user authentication. Lastly, we will use [MongoDB](https://www.mongodb.com/) as our database for storing user credentials and messages.
+
+
+### Project Flow
+
+Users will open the client and create an account so they may be authenticated in the future. Before the user credentials are saved in the server, users will be asked to give a decryption key, that can not be lost, as it will not be stored in the server. After a decryption key is entered and saved, and encryption key will be created. The user credentials, and encryption key is then sent to the server to create a new user, and a session token is returned to the client. Then the user may send a message to another user. Once a user types his message, and presses "send" the original message will begin to be encrypted. 
+### Project Questions (FAQ):
 
 1. How are we going to develop a secure, authenticated way of communicating with between the client and the server?
    
