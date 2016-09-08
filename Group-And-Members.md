@@ -1,3 +1,4 @@
-# Aurave:
-* Aaron Turner
-* Kumin In
+# Group Name: AuRave
+* Members:
+  * Aaron Turner
+  * Kumin In
