@@ -11,16 +11,17 @@ Users will open the client and create an account so they may be authenticated in
 
 ````javascript
 var userSchema = {
-    id: "int"
-    encryptionKey: "string"
-    userName: "string"
-    passwordSalt: "string"
+    id: "int",
+    encryptionKey: "string",
+    userName: "string",
+    passwordSalt: "string",
+    friends: ["int"]
 }
 
 var messageSchema = {
-    id: "int"
-    encryptedMessage: "string"
-    senderId: "int"
+    id: "int",
+    encryptedMessage: "string",
+    senderId: "int",
     receiverId: ["int"]
 }
 ````
