@@ -1,1 +1,0 @@
-All security requirements as a consequence of your model and assets.
