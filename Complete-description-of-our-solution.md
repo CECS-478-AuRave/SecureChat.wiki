@@ -1,1 +1,0 @@
-All details included. Lots of diagrams of who each components relate to each other.
