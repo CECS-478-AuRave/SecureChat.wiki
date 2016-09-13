@@ -1,6 +1,6 @@
 ### Project Implementation
 
-We will be implementing the [MEAN](https://en.wikipedia.org/wiki/MEAN_(software_bundle)) stack to implement our project. The Client will be done in [Ionic 2](http://ionicframework.com/) which uses [AngularJS](https://angular.io/) to create hybrid web/mobile apps for Android, iOS, and web. The Backend/Server will be using [Node.js](https://nodejs.org/en/) and  [Express](https://expressjs.com/) to perform logic for all of our routes, and use [PassportJS](http://passportjs.org/) for user authentication. Lastly, we will use [MongoDB](https://www.mongodb.com/) as our database for storing user credentials and messages.
+We will be implementing the [MEAN](https://en.wikipedia.org/wiki/MEAN_(software_bundle)) stack to implement our project. The Client will be done in [Ionic 2](http://ionicframework.com/) which uses [AngularJS](https://angular.io/) to create hybrid web/mobile apps for Android, iOS, and web. The Backend/Server will be using [Node.js](https://nodejs.org/en/) and  [Express](https://expressjs.com/) to perform logic for all of our routes, and use [PassportJS](http://passportjs.org/) for user authentication. We will use [MongoDB](https://www.mongodb.com/) as our database for storing user credentials and messages. Lastly, we will be using [CryptoJS](https://github.com/brix/crypto-js) for key encryption (sha256) and openssl.
 
 
 ### Project Flow / Use Case
@@ -26,6 +26,18 @@ var messageSchema = {
 }
 ````
 
+### Adversial Model
+
+### Application Properties
+
+### Assests and Stakeholders
+
+### Complete Description of our Solution
+
+### Full Rigorous Analysis
+
+### Possible Vulnerabilities
+
 ### Project Questions (FAQ):
 
 1. How are we going to develop a secure, authenticated way of communicating with between the client and the server?
@@ -39,4 +51,7 @@ b) How will we secure our endpoints for communications between client and server
 c) What are some of the attack surfaces that arise for our software?
 
 2. How are we going to Design an end-to-end encrypted messenger between two clients and server.
+
+### Related Previous Work
+
 
