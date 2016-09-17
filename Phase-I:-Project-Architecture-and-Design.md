@@ -2,7 +2,7 @@
 |    ------------------------    |
 |    [Project Implementation](#projectImplementation)    |
 |    [Project Flow / Use Case](#projectFlow)    |
-|    [Adversial Model](#adversialModel)    |
+|    [Adversarial Model](#adversarialModel)    |
 |    [Assets and Stakeholders](#assetsStakeholders)    |
 |    [Possible Vulnerabilities](#possibleVulnerbilities)    |
 |    [Attack Tree](#attackTree)    |
@@ -64,7 +64,7 @@ As stated in the [Adversarial Model](#adversarialModel), our possible vulnerabil
 
 ### <a name="attackTree"></a>Attack Tree
 
-[Attack Tree AuRave](http://i.imgur.com/Cq7ooVZ.png)
+![Attack Tree AuRave](http://i.imgur.com/Cq7ooVZ.png)
 
 ### <a name="schemaDef"></a>Schema Definitions
 
