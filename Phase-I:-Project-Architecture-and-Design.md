@@ -87,5 +87,7 @@ var messageSchema = {
 
 ### <a name="relatedWork"></a>Related Previous Work
 Aaron has used Let’s Encrypt on the past on his [personal projects](https://aaronthedev.com/#/), as well as developed web apps using the MEAN stack, such as [linkDrops](https://linkdrops.com/#/). Kumin, as well, is quite versed with the MEAN stack.
-
+[WhatsApp Article](https://www.whatsapp.com/security/)
+[Telegram Article](https://core.telegram.org/api/end-to-end)
+[Surespot Article](https://www.surespot.me/documents/how_surespot_works.html)
 
