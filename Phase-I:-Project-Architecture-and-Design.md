@@ -66,7 +66,7 @@ As stated in the [Adversarial Model](#adversarialModel), our possible vulnerabil
 
 ![Attack Tree AuRave](http://i.imgur.com/Cq7ooVZ.png)
 
-### <a name="schemaDef"></a>Schema Definitions
+### <a name="schemaDef"></a>Schema Example
 
 ````javascript
 var userSchema = {
