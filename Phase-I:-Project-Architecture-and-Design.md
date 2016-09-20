@@ -15,7 +15,7 @@
 
 ### <a name="projectImplementation"></a>Project Implementation
 
-We will be implementing the [MEAN](https://en.wikipedia.org/wiki/MEAN_(software_bundle)) stack to implement our project. The Client will be done in [Ionic 2](http://ionicframework.com/) which uses [AngularJS](https://angular.io/) to create hybrid web/mobile apps for Android, iOS, and web. The Backend/Server will be using [Node.js](https://nodejs.org/en/) and  [Express](https://expressjs.com/) to perform logic for all of our routes, and use [PassportJS](http://passportjs.org/) for user authentication. We will use [MongoDB](https://www.mongodb.com/) as our database for storing user credentials and messages. We will be using [CryptoJS](https://github.com/brix/crypto-js) for key encryption (sha256) and openssl. Lastly, we will be using [Let’s Encrypt]()
+We will be implementing the [MEAN](https://en.wikipedia.org/wiki/MEAN_(software_bundle)) stack to implement our project. The Client will be done in [Ionic 2](http://ionicframework.com/) which uses [AngularJS](https://angular.io/) to create hybrid web/mobile apps for Android, iOS, and web. The Backend/Server will be using [Node.js](https://nodejs.org/en/) and  [Express](https://expressjs.com/) to perform logic for all of our routes, and use [PassportJS](http://passportjs.org/) for user authentication. We will use [MongoDB](https://www.mongodb.com/) as our database for storing user credentials and messages. We will be using [CryptoJS](https://github.com/brix/crypto-js) for key encryption (sha256) and openssl. Lastly, we will be using [Let’s Encrypt](https://letsencrypt.org/) for certified certificates.
 
 
 ### <a name="projectFlow"></a>Project Flow / Use Case
