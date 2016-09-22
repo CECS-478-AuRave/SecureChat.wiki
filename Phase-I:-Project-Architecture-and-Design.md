@@ -1,8 +1,9 @@
 |     Phase 1: Table Of Contents    |
 |    ------------------------    |
+|    [Project Presentation](#projectPresentation)    |
 |    [Project Implementation](#projectImplementation)    |
 |    [Project Flow / Use Case](#projectFlow)    |
-|    [Adversarial Model](#adversarialModel)    |
+|    [Adversial Model](#adversialModel)    |
 |    [Assets and Stakeholders](#assetsStakeholders)    |
 |    [Possible Vulnerabilities](#possibleVulnerbilities)    |
 |    [Attack Tree](#attackTree)    |
@@ -10,8 +11,8 @@
 |    [Related Previous Work](#relatedWork)    |
 
 
-
-
+### <a name="projectPresentation"></a>Project Presentation
+The presentation of this project, and it’s specifications, [is available here](https://docs.google.com/presentation/d/1WMzAX9UDbnBE9hWJrqEuSUN-hzCboMJbRTVN1TRlIJs/edit?usp=sharing)
 
 ### <a name="projectImplementation"></a>Project Implementation
 
