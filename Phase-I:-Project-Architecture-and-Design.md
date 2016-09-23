@@ -8,6 +8,7 @@
 |    [Assets and Stakeholders](#assetsStakeholders)    |
 |    [Possible Vulnerabilities](#possibleVulnerbilities)    |
 |    [Attack Tree](#attackTree)    |
+|    [Project Diagram](#diagram)    |
 |    [Schema Definitions](#schemaDef)    |
 |    [Related Previous Work](#relatedWork)    |
 
@@ -85,6 +86,10 @@ As stated in the [Adversarial Model](#adversarialModel), our possible vulnerabil
 ### <a name="attackTree"></a>Attack Tree
 
 ![Attack Tree AuRave](http://i.imgur.com/Cq7ooVZ.png)
+
+### <a name="diagram"></a>Project Diagram
+
+![Projet Diagram AuRave](http://i.imgur.com/6XNxbUP.png)
 
 ### <a name="schemaDef"></a>Schema Example
 
