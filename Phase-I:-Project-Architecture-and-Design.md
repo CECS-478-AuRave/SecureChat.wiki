@@ -12,7 +12,7 @@
 
 
 ### <a name="projectPresentation"></a>Project Presentation
-The presentation of this project, and it’s specifications, [is available here](https://docs.google.com/presentation/d/1WMzAX9UDbnBE9hWJrqEuSUN-hzCboMJbRTVN1TRlIJs/edit?usp=sharing)
+The presentation of this project, [is available here](https://docs.google.com/presentation/d/1WMzAX9UDbnBE9hWJrqEuSUN-hzCboMJbRTVN1TRlIJs/edit?usp=sharing)
 
 ### <a name="projectImplementation"></a>Project Implementation
 
