@@ -28,7 +28,8 @@ To provide message integrity we need to first obtain a certificate from a CA and
 
 **How are we going to provide message confidentiality:**
 
-To provide message confidentiality, we will be using OpenPGP. OpenPGP provides many modules for hashing, encrypting, and decrypting messages and objects such as md5 hashing algorithm, AES encrypt and decrypt algorithm, and sha-256.
+To provide message confidentiality, we will be using OpenPGP. OpenPGP provides many modules for hashing, encrypting, and decrypting messages and objects.
+
 
 **How are we going to provide user authentication:**
 
