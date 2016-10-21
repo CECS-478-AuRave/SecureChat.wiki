@@ -153,7 +153,7 @@ Response: 200
         "_id": "5807fa85df31ad5bde8b2582"
       },
       {
-        "message": "I'm doing fine. We're wrecking this project.",
+        "message": "I'm doing fine. Good job on the front end!",
         "from": "Kumin In",
         "date": "2016-10-19T23:13:20.497Z",
         "_id": "5807fe10bd56f65f33e8c85f"
@@ -208,7 +208,7 @@ Response: 201
       "_id": "5807fa85df31ad5bde8b2582"
     },
     {
-      "message": "I'm doing fine. We're wrecking this project.",
+      "message": "I'm doing fine. Good job on the front end!",
       "from": "Kumin In",
       "date": "2016-10-19T23:13:20.497Z",
       "_id": "5807fe10bd56f65f33e8c85f"
