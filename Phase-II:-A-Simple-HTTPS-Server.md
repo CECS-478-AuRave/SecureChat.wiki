@@ -290,11 +290,11 @@ Response 200
 ## Postman Test Images
 
 
-![Imgur](https://i.imgur.com/89YtP5c.png)
+![Imgur](i.imgur.com/89YtP5c.png)
 
-![Imgur](https://i.imgur.com/lbhOmSO.png)
+![Imgur](i.imgur.com/lbhOmSO.png)
 
-![Imgur](https://i.imgur.com/j6Ssd5L.png)
+![Imgur](i.imgur.com/j6Ssd5L.png)
 
 ![Imgur](https://i.imgur.com/92nR3jV.png)
 
