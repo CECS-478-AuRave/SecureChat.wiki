@@ -12,7 +12,7 @@
 
 ***
 
-### Get user information
+### Get user information by id
 
 `GET /api/v1/user/id/:id`
 
@@ -23,6 +23,8 @@ Retrieves the user information based on the Facebook ID.
 |:----------:|:--------:|:----------------------------:|
 |access_token| String   | User's facebook access token |
 | id         | String   | A User's facebook ID         |
+
+### Get user information by email
 
 `GET /api/v1/user/email/:email`
 
