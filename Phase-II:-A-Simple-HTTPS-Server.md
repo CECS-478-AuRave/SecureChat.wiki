@@ -1,14 +1,36 @@
 ## API Endpoints
 
-### Check if user is logged in
-
-`GET /api/v1/login`
-
-***
-
 ### Login user
 
 `POST /api/v1/login`
+
+Creates and login the user by using their facebook profile.
+
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+
+#### Response:
+
+```json
+Response: 200
+{
+  "Session": "True",
+  "user": {
+    "_id": "58097afb4ea17b71a7f254c2",
+    "name": "Aaron Turner",
+    "email": "",
+    "profilePhotoURL": "graph.facebook.com/AaronID/picture",
+    "__v": 0,
+    "pendingFriends": [],
+    "friends": [],
+    "facebook": {
+      "id": "AaronID"
+    }
+  }
+}
+```
 
 ***
 
@@ -31,12 +53,12 @@ Response: 200
   "_id": "5807f1f75e22d052a7fd7994",
   "name": "Kumin In",
   "email": "example@example.com",
-  "profilePhotoURL": "graph.facebook.com/example_id/picture",
+  "profilePhotoURL": "graph.facebook.com/KuminID/picture",
   "__v": 0,
   "pendingFriends": [],
   "friends": [],
   "facebook": {
-    "id": "example_id"
+    "id": "KuminID"
   }
 }
 ```
@@ -62,12 +84,12 @@ Response: 200
   "_id": "5807f1f75e22d052a7fd7994",
   "name": "Kumin In",
   "email": "example@example.com",
-  "profilePhotoURL": "graph.facebook.com/example_id/picture",
+  "profilePhotoURL": "graph.facebook.com/KuminID/picture",
   "__v": 0,
   "pendingFriends": [],
   "friends": [],
   "facebook": {
-    "id": "example_id"
+    "id": "KuminID"
   }
 }
 ```
