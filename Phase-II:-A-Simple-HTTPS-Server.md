@@ -18,11 +18,30 @@
 
 Retrieves the user information based on the Facebook ID.
 
-#### Parameters
+#### Parameters:
 | **Name**   | **Type** | **Description**              |
 |:----------:|:--------:|:----------------------------:|
 |access_token| String   | User's facebook access token |
 | id         | String   | A User's facebook ID         |
+
+#### Response:
+```json
+Response: 200
+{
+  "_id": "5807f1f75e22d052a7fd7994",
+  "name": "Kumin In",
+  "email": "example@example.com",
+  "profilePhotoURL": "graph.facebook.com/example_id/picture",
+  "__v": 0,
+  "pendingFriends": [],
+  "friends": [],
+  "facebook": {
+    "id": "example_id"
+  }
+}
+```
+
+***
 
 ### Get user information by email
 
@@ -30,13 +49,13 @@ Retrieves the user information based on the Facebook ID.
 
 Retrieves the user information based on the Email.
 
-#### Parameters
+#### Parameters:
 | **Name**   | **Type** | **Description**              |
 |:----------:|:--------:|:----------------------------:|
 |access_token| String   | User's facebook access token |
 | email      | String   | A User's email address       |
 
-#### Response
+#### Response:
 ```json
 Response: 200
 {
