@@ -286,3 +286,20 @@ Response 200
   ]
 }
 ```
+
+## Postman Test Images
+
+
+![Imgur](http://i.imgur.com/89YtP5c.png)
+
+![Imgur](http://i.imgur.com/lbhOmSO.png)
+
+![Imgur](http://i.imgur.com/j6Ssd5L.png)
+
+![Imgur](http://i.imgur.com/92nR3jV.png)
+
+![Imgur](http://i.imgur.com/SRyHOs5.png)
+
+![Imgur](http://i.imgur.com/3zNGEzG.png)
+
+![Imgur](http://i.imgur.com/lTwPgzQ.png)
