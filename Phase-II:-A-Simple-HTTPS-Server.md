@@ -143,9 +143,13 @@ Response: 200
         "_id": "58080117a6e859636442b90c"
       }
     ],
-    "members": [
-      "Aaron_ID",
-      "Kumin_ID"
+    "memberNames": [
+      "Kumin In",
+      "Aaron Turner"
+    ],
+    "memberIDs": [
+      "AaronID",
+      "KuminID"
     ]
   }
 ]
@@ -158,7 +162,7 @@ Response: 200
 
 Updates a conversation with a new message from a user.
 
-#### Parameters
+#### Parameters:
 
 |    **Name**    | **Type** | **Description**              |
 |:--------------:|:--------:|:----------------------------:|
@@ -166,10 +170,12 @@ Updates a conversation with a new message from a user.
 | message        | String   | The message being sent       |
 | conversationID | String   | ID for the conversation      |
 
+#### Response:
+
 ```json
 Response: 201
 {
-  "_id": "Aaron_IDKumin_ID",
+  "_id": "AaronID_KuminID",
   "date": "2016-10-21T01:55:32.882Z",
   "__v": 3,
   "message": [
@@ -198,9 +204,13 @@ Response: 201
       "_id": "58097594289e316c9aafbb7c"
     }
   ],
-  "members": [
-    "Aaron_ID",
-    "Kumin_ID"
+  "memberNames": [
+    "Kumin In",
+    "Aaron Turner"
+  ],
+  "memberIDs": [
+    "AaronID",
+    "KuminID"
   ]
 }
 ```
@@ -208,4 +218,49 @@ Response: 201
 
 ### Create a new conversation for a user.
 
+Create a new conversation for the users provided. Message Object is sent as a JSON Object in the **body**.
+
 `POST /api/v1/conversation`
+
+#### Parameter:
+|    **Name**    | **Type** | **Description**              |
+|:--------------:|:--------:|:----------------------------:|
+|access_token    | String   | User's facebook access token |
+| message        | Object   | The message being sent       |
+
+_message Object:_
+
+```json
+{
+	"access_token": "UserAccessToken",
+	"message": "hey man how are you doing?",
+	"names": ["Kumin In"],
+	"members": ["KuminID"]
+}
+```
+#### Response:
+
+```json
+Response 200
+{
+  "_id": "AaronID_KuminID",
+  "date": "2016-10-21T02:24:03.247Z",
+  "__v": 0,
+  "message": [
+    {
+      "message": "hey man how are you doing?",
+      "from": "Aaron Turner",
+      "date": "2016-10-21T02:24:03.247Z",
+      "_id": "58097c43143bbf72c60805ff"
+    }
+  ],
+  "memberNames": [
+    "Kumin In",
+    "Aaron Turner"
+  ],
+  "memberIDs": [
+    "AaronID",
+    "KuminID"
+  ]
+}
+```
