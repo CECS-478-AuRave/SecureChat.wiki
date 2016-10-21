@@ -92,7 +92,7 @@ As stated in the [Adversarial Model](#adversarialModel), our possible vulnerabil
 
 ![Projet Diagram AuRave](http://i.imgur.com/6XNxbUP.png)
 
-### <a name="schemaDef"></a>Schema Example
+### <a name="schemaDef"></a>Schema Examples
 
 ````javascript
 var userSchema = {
