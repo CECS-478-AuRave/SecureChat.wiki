@@ -120,7 +120,7 @@ Retrieves All of the User's conversation.
 Response: 200
 [
   {
-    "_id": "Aaron_IDKumin_ID",
+    "_id": "AaronID_KuminID",
     "date": "2016-10-19T23:26:15.234Z",
     "__v": 2,
     "message": [
