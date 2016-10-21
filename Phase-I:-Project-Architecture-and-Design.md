@@ -86,11 +86,11 @@ As stated in the [Adversarial Model](#adversarialModel), our possible vulnerabil
 
 ### <a name="attackTree"></a>Attack Tree
 
-![Attack Tree AuRave](http://i.imgur.com/Cq7ooVZ.png)
+![Attack Tree AuRave](https://files.aaronthedev.com/$/yxzkb)
 
 ### <a name="diagram"></a>Project Diagram
 
-![Projet Diagram AuRave](http://i.imgur.com/6XNxbUP.png)
+![Projet Diagram AuRave](https://files.aaronthedev.com/$/4fen5)
 
 ### <a name="schemaDef"></a>Schema Examples
 
