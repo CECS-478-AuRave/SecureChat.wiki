@@ -16,15 +16,23 @@
 
 `GET /api/v1/user/id/:id`
 
-`GET /api/v1/user/email/:email`
-
-Retrieves the user information based on the Facebook ID or Email provided depending on the route API endpoint.
+Retrieves the user information based on the Facebook ID.
 
 #### Parameters
-| **Name** | **Type** | **Description**        |
-|:--------:|:--------:|:----------------------:|
-| id       | String   | A User's facebook ID   |
-| email    | String   | A User's email address |
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+| id         | String   | A User's facebook ID         |
+
+`GET /api/v1/user/email/:email`
+
+Retrieves the user information based on the Email.
+
+#### Parameters
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+| email      | String   | A User's email address       |
 
 #### Response
 ```json
@@ -82,8 +90,9 @@ Response: 200
 Retrieves All of the User's conversation.
 
 #### Parameters:
-| **Name** | **Type** | **Description**        |
-|:--------:|:--------:|:----------------------:|
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
 
 #### Response:
 ```json
@@ -126,6 +135,54 @@ Response: 200
 
 `PUT /api/v1/conversation`
 
+Updates a conversation with a new message from a user.
+
+#### Parameters
+
+|    **Name**    | **Type** | **Description**              |
+|:--------------:|:--------:|:----------------------------:|
+|access_token    | String   | User's facebook access token |
+| message        | String   | The message being sent       |
+| conversationID | String   | ID for the conversation      |
+
+```json
+Response: 201
+{
+  "_id": "Aaron_IDKumin_ID",
+  "date": "2016-10-21T01:55:32.882Z",
+  "__v": 3,
+  "message": [
+    {
+      "message": "hey man how are you doing?",
+      "from": "Aaron Turner",
+      "date": "2016-10-19T22:58:13.564Z",
+      "_id": "5807fa85df31ad5bde8b2582"
+    },
+    {
+      "message": "I'm doing fine. We're wrecking this project.",
+      "from": "Kumin In",
+      "date": "2016-10-19T23:13:20.497Z",
+      "_id": "5807fe10bd56f65f33e8c85f"
+    },
+    {
+      "message": "Hermdad was here!",
+      "from": "Kumin In",
+      "date": "2016-10-19T23:26:15.234Z",
+      "_id": "58080117a6e859636442b90c"
+    },
+    {
+      "message": "THIS IS REALLY SICK!!!!!",
+      "from": "Kumin In",
+      "date": "2016-10-21T01:55:32.882Z",
+      "_id": "58097594289e316c9aafbb7c"
+    }
+  ],
+  "members": [
+    "Aaron_ID",
+    "Kumin_ID"
+  ]
+}
+```
 ***
 
 ### Create a new conversation for a user.
