@@ -292,14 +292,14 @@ Response 200
 
 ![Imgur](https://files.aaronthedev.com/$/pydwj)
 
-![Imgur](i.imgur.com/lbhOmSO.png)
+![Imgur](https://files.aaronthedev.com/$/vn26q)
 
-![Imgur](i.imgur.com/j6Ssd5L.png)
+![Imgur](https://files.aaronthedev.com/$/fkx46)
 
-![Imgur](http://i.imgur.com/92nR3jV.png)
+![Imgur](https://files.aaronthedev.com/$/2zzsa)
 
-![Imgur](http://i.imgur.com/SRyHOs5.png)
+![Imgur](https://files.aaronthedev.com/$/cz42a)
 
-![Imgur](http://i.imgur.com/3zNGEzG.png)
+![Imgur](https://files.aaronthedev.com/$/xcjn8)
 
-![Imgur](http://i.imgur.com/lTwPgzQ.png)
+![Imgur](https://files.aaronthedev.com/$/8tavd)
