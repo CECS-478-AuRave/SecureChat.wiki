@@ -18,15 +18,19 @@ Response: 200
 {
   "Session": "True",
   "user": {
-    "_id": "58097afb4ea17b71a7f254c2",
+    "_id": "581bfe92ddb3b4fe8d6184c8",
     "name": "Aaron Turner",
     "email": "",
-    "profilePhotoURL": "graph.facebook.com/AaronID/picture",
+    "profilePhotoURL": "graph.facebook.com/facebookId/picture",
     "__v": 0,
+    "keywords": [
+      "aaron",
+      "turner"
+    ],
     "pendingFriends": [],
     "friends": [],
     "facebook": {
-      "id": "AaronID"
+      "id": "facebookId"
     }
   }
 }
@@ -36,7 +40,7 @@ Response: 200
 
 ### Get user information by id
 
-`GET /api/v1/user/id/:id`
+`GET /api/v1/user/:id`
 
 Retrieves the user information based on the Facebook ID.
 
@@ -50,46 +54,21 @@ Retrieves the user information based on the Facebook ID.
 ```json
 Response: 200
 {
-  "_id": "5807f1f75e22d052a7fd7994",
+  "_id": "581bfe8dddb3b4fe8d6184c7",
   "name": "Kumin In",
-  "email": "example@example.com",
-  "profilePhotoURL": "graph.facebook.com/KuminID/picture",
+  "email": "abc@example.com",
+  "profilePhotoURL": "graph.facebook.com/facebookId/picture",
   "__v": 0,
+  "keywords": [
+    "abc",
+    "@example",
+    "com",
+    "kumin"
+  ],
   "pendingFriends": [],
   "friends": [],
   "facebook": {
-    "id": "KuminID"
-  }
-}
-```
-
-***
-
-### Get user information by email
-
-`GET /api/v1/user/email/:email`
-
-Retrieves the user information based on the Email.
-
-#### Parameters:
-| **Name**   | **Type** | **Description**              |
-|:----------:|:--------:|:----------------------------:|
-|access_token| String   | User's facebook access token |
-| email      | String   | A User's email address       |
-
-#### Response:
-```json
-Response: 200
-{
-  "_id": "5807f1f75e22d052a7fd7994",
-  "name": "Kumin In",
-  "email": "example@example.com",
-  "profilePhotoURL": "graph.facebook.com/KuminID/picture",
-  "__v": 0,
-  "pendingFriends": [],
-  "friends": [],
-  "facebook": {
-    "id": "KuminID"
+    "id": "facebookId"
   }
 }
 ```
@@ -98,13 +77,13 @@ Response: 200
 
 ### Get public key for a user.
 
-`GET /api/v1/user/id/:id/publicKey`
+`GET /api/v1/user/:id/publicKey`
 
 ***
 
 ### Update existing public key for the user.
 
-`PUT /api/v1/user/id/:id/publicKey`
+`PUT /api/v1/user/publicKey`
 
 ***
 
@@ -112,17 +91,87 @@ Response: 200
 
 `PUT /api/v1/user/friend/accept`
 
+Accepts a pending friend request for a given user.
+
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+|otherUserID | String   | other user's facebook Id     |
+
+#### Response:
+```json
+Response: 201
+{
+  "message": "Successfully added friends"
+}
+```
+
 ***
 
 ### Decline pending friend request
 
 `PUT /api/v1/user/friend/decline`
 
+Declines a pending friend request for a given user.
+
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+|otherUserID | String   | other user's facebook Id     |
+
+#### Response:
+```json
+Response: 201
+{
+  "message": "Successfully removed pending friend."
+}
+```
+
 ***
 
 ### Create new friend request
 
 `PUT /api/v1/user/friend/add`
+
+Creates a new pending friend request for the given user.
+
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+|otherUserID | String   | other user's facebook Id     |
+
+#### Response:
+```json
+Response: 201
+{
+  "message": "Successfully added to pending list"
+}
+```
+
+***
+
+### Accept pending friend request
+
+`PUT /api/v1/user/friend/delete`
+
+Remove a friend from the user's friend list.
+
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+|otherUserID | String   | other user's facebook Id     |
+
+#### Response:
+```json
+Response: 201
+{
+  "message": "Successfully deleted friend."
+}
+```
 
 ***
 
@@ -142,36 +191,61 @@ Retrieves All of the User's conversation.
 Response: 200
 [
   {
-    "_id": "AaronID_KuminID",
-    "date": "2016-10-19T23:26:15.234Z",
+    "_id": "581c030411270a049a33a051",
+    "conversationID": "581bfe8dddb3b4fe8d6184c7_581bfe92ddb3b4fe8d6184c8",
+    "date": "2016-11-04T05:40:28.773Z",
     "__v": 2,
     "message": [
       {
-        "message": "hey man how are you doing?",
+        "_id": "581c030411270a049a33a050",
+        "message": "Hey, I can send a message to the server :^)!!",
         "from": "Aaron Turner",
-        "date": "2016-10-19T22:58:13.564Z",
-        "_id": "5807fa85df31ad5bde8b2582"
+        "date": "2016-11-04T03:39:48.638Z",
+        "__v": 0
       },
       {
-        "message": "I'm doing fine. Good job on the front end!",
+        "_id": "581c1f49432e5e0928829cec",
+        "message": "This is a new message!",
         "from": "Kumin In",
-        "date": "2016-10-19T23:13:20.497Z",
-        "_id": "5807fe10bd56f65f33e8c85f"
-      },
-      {
-        "message": "Hermdad was here!",
-        "from": "Kumin In",
-        "date": "2016-10-19T23:26:15.234Z",
-        "_id": "58080117a6e859636442b90c"
+        "date": "2016-11-04T05:40:25.465Z",
+        "__v": 0
       }
     ],
-    "memberNames": [
-      "Kumin In",
-      "Aaron Turner"
-    ],
-    "memberIDs": [
-      "AaronID",
-      "KuminID"
+    "members": [
+      {
+        "_id": "581bfe8dddb3b4fe8d6184c7",
+        "name": "Kumin In",
+        "email": "example@example.com",
+        "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
+        "__v": 2,
+        "keywords": [
+          "example",
+          "@example",
+          "com",
+          "kumin"
+        ],
+        "pendingFriends": [],
+        "friends": [],
+        "facebook": {
+          "id": "FacebookId"
+        }
+      },
+      {
+        "_id": "581bfe92ddb3b4fe8d6184c8",
+        "name": "Aaron Turner",
+        "email": "",
+        "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
+        "__v": 5,
+        "keywords": [
+          "aaron",
+          "turner"
+        ],
+        "pendingFriends": [],
+        "friends": [],
+        "facebook": {
+          "id": "FacebookId"
+        }
+      }
     ]
   }
 ]
@@ -197,42 +271,61 @@ Updates a conversation with a new message from a user.
 ```json
 Response: 201
 {
-  "_id": "AaronID_KuminID",
-  "date": "2016-10-21T01:55:32.882Z",
-  "__v": 3,
+  "_id": "581c030411270a049a33a051",
+  "conversationID": "581bfe8dddb3b4fe8d6184c7_581bfe92ddb3b4fe8d6184c8",
+  "date": "2016-11-04T05:40:28.773Z",
+  "__v": 2,
   "message": [
     {
-      "message": "hey man how are you doing?",
+      "_id": "581c030411270a049a33a050",
+      "message": "Hey, I can send a message to the server :^)!!",
       "from": "Aaron Turner",
-      "date": "2016-10-19T22:58:13.564Z",
-      "_id": "5807fa85df31ad5bde8b2582"
+      "date": "2016-11-04T03:39:48.638Z",
+      "__v": 0
     },
     {
-      "message": "I'm doing fine. Good job on the front end!",
+      "_id": "581c1f49432e5e0928829cec",
+      "message": "This is a new message!",
       "from": "Kumin In",
-      "date": "2016-10-19T23:13:20.497Z",
-      "_id": "5807fe10bd56f65f33e8c85f"
-    },
-    {
-      "message": "Hermdad was here!",
-      "from": "Kumin In",
-      "date": "2016-10-19T23:26:15.234Z",
-      "_id": "58080117a6e859636442b90c"
-    },
-    {
-      "message": "THIS IS REALLY SICK!!!!!",
-      "from": "Kumin In",
-      "date": "2016-10-21T01:55:32.882Z",
-      "_id": "58097594289e316c9aafbb7c"
+      "date": "2016-11-04T05:40:25.465Z",
+      "__v": 0
     }
   ],
-  "memberNames": [
-    "Kumin In",
-    "Aaron Turner"
-  ],
-  "memberIDs": [
-    "AaronID",
-    "KuminID"
+  "members": [
+    {
+      "_id": "581bfe8dddb3b4fe8d6184c7",
+      "name": "Kumin In",
+      "email": "example@example.com",
+      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
+      "__v": 2,
+      "keywords": [
+        "example",
+        "@example",
+        "com",
+        "kumin"
+      ],
+      "pendingFriends": [],
+      "friends": [],
+      "facebook": {
+        "id": "FacebookId"
+      }
+    },
+    {
+      "_id": "581bfe92ddb3b4fe8d6184c8",
+      "name": "Aaron Turner",
+      "email": "",
+      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
+      "__v": 5,
+      "keywords": [
+        "aaron",
+        "turner"
+      ],
+      "pendingFriends": [],
+      "friends": [],
+      "facebook": {
+        "id": "FacebookId"
+      }
+    }
   ]
 }
 ```
@@ -240,9 +333,9 @@ Response: 201
 
 ### Create a new conversation for a user.
 
-Create a new conversation for the users provided. Message Object is sent as a JSON Object in the **body**.
-
 `POST /api/v1/conversation`
+
+Create a new conversation for the users provided. Message Object is sent as a JSON Object in the **body**.
 
 #### Parameter:
 |    **Name**    | **Type** | **Description**              |
@@ -255,34 +348,63 @@ _message Object:_
 ```json
 {
 	"access_token": "UserAccessToken",
-	"message": "hey man how are you doing?",
-	"names": ["Kumin In"],
-	"members": ["KuminID"]
+	"message": "Hey, I can send a message to the server :^)!!",
+	"members": ["581bfe8dddb3b4fe8d6184c7"]
 }
 ```
 #### Response:
 
 ```json
-Response 200
+Response: 201
 {
-  "_id": "AaronID_KuminID",
-  "date": "2016-10-21T02:24:03.247Z",
+  "_id": "581c030411270a049a33a051",
+  "conversationID": "581bfe8dddb3b4fe8d6184c7_581bfe92ddb3b4fe8d6184c8",
+  "date": "2016-11-04T03:39:48.638Z",
   "__v": 0,
   "message": [
     {
-      "message": "hey man how are you doing?",
+      "_id": "581c030411270a049a33a050",
+      "message": "Hey, I can send a message to the server :^)!!",
       "from": "Aaron Turner",
-      "date": "2016-10-21T02:24:03.247Z",
-      "_id": "58097c43143bbf72c60805ff"
+      "date": "2016-11-04T03:39:48.638Z",
+      "__v": 0
     }
   ],
-  "memberNames": [
-    "Kumin In",
-    "Aaron Turner"
-  ],
-  "memberIDs": [
-    "AaronID",
-    "KuminID"
+  "members": [
+    {
+      "_id": "581bfe8dddb3b4fe8d6184c7",
+      "name": "Kumin In",
+      "email": "example@example.com",
+      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
+      "__v": 2,
+      "keywords": [
+        "example",
+        "@example",
+        "com",
+        "kumin"
+      ],
+      "pendingFriends": [],
+      "friends": [],
+      "facebook": {
+        "id": "FacebookId"
+      }
+    },
+    {
+      "_id": "581bfe92ddb3b4fe8d6184c8",
+      "name": "Aaron Turner",
+      "email": "",
+      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
+      "__v": 5,
+      "keywords": [
+        "aaron",
+        "turner"
+      ],
+      "pendingFriends": [],
+      "friends": [],
+      "facebook": {
+        "id": "FacebookId"
+      }
+    }
   ]
 }
 ```
