@@ -945,20 +945,3 @@ Response: 201
   }
 ]
 ```
-
-## Postman Test Images
-
-
-![Imgur](https://files.aaronthedev.com/$/pydwj)
-
-![Imgur](https://files.aaronthedev.com/$/vn26q)
-
-![Imgur](https://files.aaronthedev.com/$/fkx46)
-
-![Imgur](https://files.aaronthedev.com/$/2zzsa)
-
-![Imgur](https://files.aaronthedev.com/$/cz42a)
-
-![Imgur](https://files.aaronthedev.com/$/xcjn8)
-
-![Imgur](https://files.aaronthedev.com/$/8tavd)
