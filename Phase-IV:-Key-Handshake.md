@@ -1,4 +1,4 @@
-All Code pertaining to encryption/decryption can be found at [this link](https://github.com/CECS-478-AuRave/SecureChat/blob/master/client/secureChatIonic/app/providers/app-crypto/app-crypto.ts).
+Code outlining the encryption/decryption process can be found at [this link](https://github.com/CECS-478-AuRave/SecureChat/blob/master/client/secureChatIonic/app/providers/app-crypto/app-crypto.ts).
 
 The security libraries used are [CryptoJS](https://www.npmjs.com/package/crypto-js) and [Kbpgp](https://keybase.io/kbpgp).
 
