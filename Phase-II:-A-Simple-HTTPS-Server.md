@@ -18,19 +18,29 @@ Response: 200
 {
   "Session": "True",
   "user": {
-    "_id": "581bfe92ddb3b4fe8d6184c8",
-    "name": "Aaron Turner",
-    "email": "",
-    "profilePhotoURL": "graph.facebook.com/facebookId/picture",
-    "__v": 0,
+    "_id": "5844c20d7ee7e822d4d5414e",
+    "name": "Kumin In",
+    "email": "example@example.com",
+    "profilePhotoURL": "graph.facebook.com/Kumin_facebook_id/picture",
+    "__v": 1,
     "keywords": [
-      "aaron",
-      "turner"
+      "example",
+      "@example",
+      "com",
+      "kumin"
     ],
     "pendingFriends": [],
-    "friends": [],
+    "friends": [
+      "friend_facebook_id"
+    ],
+    "publicKey": {
+      "keys": {
+        "pgp": "Pretty Good Privacy Key",
+        "readable": "Readable Key"
+      }
+    },
     "facebook": {
-      "id": "facebookId"
+      "id": "Kumin_facebook_id"
     }
   }
 }
