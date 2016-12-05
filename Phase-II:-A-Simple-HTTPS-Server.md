@@ -789,8 +789,8 @@ _message Object:_
 {
 	"access_token": "UserAccessToken",
 	"message": "Hey, I can send a message to the server :^)!!",
-	"names": [List_Of_Names],
-	"members": [List_Of_Facebook_ID]
+	"names": ["List_Of_Names"],
+	"members": ["List_Of_Facebook_ID"]
 }
 ```
 #### Response:
