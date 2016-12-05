@@ -205,7 +205,7 @@ Response: 200
         "id": "facebookid"
       }
     }
-   ]
+   ],
   "pendingFriends": [
     {
       "_id": "5844c39b7ee7e822d4d5414f",
