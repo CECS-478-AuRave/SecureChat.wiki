@@ -532,75 +532,178 @@ Response: 200
 Updates a conversation with a new message from a user.
 
 #### Parameters:
-
 |    **Name**    | **Type** | **Description**              |
 |:--------------:|:--------:|:----------------------------:|
 |access_token    | String   | User's facebook access token |
-| message        | String   | The message being sent       |
-| conversationID | String   | ID for the conversation      |
+| message        | Object   | The message being sent       |
+
+_message Object:_
+```json
+{
+	"access_token": "access_token",
+	"message": {
+		"5840b911de8fe11352d23869" : "Message Encrypted with Kumin's key.",
+		"5840b926de8fe11352d2386a" : "Message Encrypted with Aaron's key."
+	},
+	"messageKey": { 
+		"5840b911de8fe11352d23869" : "312bdfjg2Efh241", 
+		"5840b926de8fe11352d2386a" : "443j2h4jl13kkfH"
+	},
+	"conversationID" : "5840b911de8fe11352d23869_5840b926de8fe11352d2386a"
+}
+```
 
 #### Response:
 
 ```json
 Response: 201
-{
-  "_id": "581c030411270a049a33a051",
-  "conversationID": "581bfe8dddb3b4fe8d6184c7_581bfe92ddb3b4fe8d6184c8",
-  "date": "2016-11-04T05:40:28.773Z",
-  "__v": 2,
-  "message": [
-    {
-      "_id": "581c030411270a049a33a050",
-      "message": "Hey, I can send a message to the server :^)!!",
-      "from": "Aaron Turner",
-      "date": "2016-11-04T03:39:48.638Z",
-      "__v": 0
-    },
-    {
-      "_id": "581c1f49432e5e0928829cec",
-      "message": "This is a new message!",
-      "from": "Kumin In",
-      "date": "2016-11-04T05:40:25.465Z",
-      "__v": 0
-    }
-  ],
-  "members": [
-    {
-      "_id": "581bfe8dddb3b4fe8d6184c7",
-      "name": "Kumin In",
-      "email": "example@example.com",
-      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
-      "__v": 2,
-      "keywords": [
-        "example",
-        "@example",
-        "com",
-        "kumin"
-      ],
-      "pendingFriends": [],
-      "friends": [],
-      "facebook": {
-        "id": "FacebookId"
+[
+  {
+    "_id": "5844c5b3aa109f230ea416de",
+    "conversationID": "58448f921edb751c5ff4dd1b_584490541edb751c5ff4dd1c_5844c39b7ee7e822d4d5414f",
+    "date": "2016-12-05T01:42:12.289Z",
+    "__v": 2,
+    "messages": [
+      {
+        "_id": "5844c5b3aa109f230ea416df",
+        "message": [
+          {
+            "_id": "5844c5b3aa109f230ea416db",
+            "message": "{\"messageText\":\"U2FsdGVkX181/XMfO0sZDDVwTSs56jSZuDkwexcUSvk=\",\"messageHmac\":\"b760f1ddde1bd50c229f931c312ce6d9cd944dd4aa7b49626ae1ac222721ec8c\"}",
+            "from": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "date": "2016-12-05T01:41:07.170Z",
+            "issuedTo": {
+              "_id": "58448f921edb751c5ff4dd1b",
+              "name": "Aaron Turner",
+              "profilePhotoURL": "graph.facebook.com/363405437330119/picture"
+            },
+            "messageKey": "message key for issuedTo.name",
+            "__v": 0
+          },
+          {
+            "_id": "5844c5b3aa109f230ea416dc",
+            "message": "{\"messageText\":\"U2FsdGVkX19geAUJQiAVtstzQ75LcC/0ncCaeMZWTfg=\",\"messageHmac\":\"9e542b1c428d1ef14cf52eb2a6fdf7eb378ab601eb8462ac7513857564c445c2\"}",
+            "from": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "date": "2016-12-05T01:41:07.170Z",
+            "issuedTo": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "messageKey": "message key for issuedTo.name",
+            "__v": 0
+          },
+          {
+            "_id": "5844c5b3aa109f230ea416dd",
+            "message": "{\"messageText\":\"U2FsdGVkX1+PImcjXxLUKS1AeHttLe3kdQtRmYVkGCY=\",\"messageHmac\":\"e67936855b3cbd1bc7b820fe83c02f6ba7d12a63ec2ceb49ca2e4a0d6818773e\"}",
+            "from": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "date": "2016-12-05T01:41:07.170Z",
+            "issuedTo": {
+              "_id": "5844c39b7ee7e822d4d5414f",
+              "name": "Dorothy Goldmanson",
+              "profilePhotoURL": "graph.facebook.com/101368983691345/picture"
+            },
+            "messageKey": "message key for issuedTo.name",
+            "__v": 0
+          }
+        ]
       }
-    },
-    {
-      "_id": "581bfe92ddb3b4fe8d6184c8",
-      "name": "Aaron Turner",
-      "email": "",
-      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
-      "__v": 5,
-      "keywords": [
-        "aaron",
-        "turner"
-      ],
-      "pendingFriends": [],
-      "friends": [],
-      "facebook": {
-        "id": "FacebookId"
+    ],
+    "members": [
+      {
+        "_id": "58448f921edb751c5ff4dd1b",
+        "name": "Aaron Turner",
+        "email": "",
+        "profilePhotoURL": "graph.facebook.com/363405437330119/picture",
+        "__v": 7,
+        "keywords": [
+          "aaron",
+          "turner"
+        ],
+        "pendingFriends": [],
+        "friends": [
+          "103333946827384",
+          "10209053747955912",
+          "101368983691345"
+        ],
+        "publicKey": {
+          "keys": {
+            "pgp": "Pretty Good Privacy Key",
+            "readable": "Readable Key"
+          }
+        },
+        "facebook": {
+          "id": "363405437330119"
+        }
+      },
+      {
+        "_id": "584490541edb751c5ff4dd1c",
+        "name": "Shush Tester",
+        "email": "shush_xxzudhv_tester@tfbnw.net",
+        "profilePhotoURL": "graph.facebook.com/103333946827384/picture",
+        "__v": 5,
+        "keywords": [
+          "shush_xxzudhv_tester@tfbnw",
+          "shush",
+          "tester"
+        ],
+        "pendingFriends": [],
+        "friends": [
+          "363405437330119",
+          "101368983691345"
+        ],
+        "publicKey": {
+          "keys": {
+            "pgp": "Pretty Good Privacy Key",
+            "readable": "Readable Key"
+          }
+        },
+        "facebook": {
+          "id": "103333946827384"
+        }
+      },
+      {
+        "_id": "5844c39b7ee7e822d4d5414f",
+        "name": "Dorothy Goldmanson",
+        "email": "akniajhwiv_1480898152@tfbnw.net",
+        "profilePhotoURL": "graph.facebook.com/101368983691345/picture",
+        "__v": 4,
+        "keywords": [
+          "akniajhwiv_",
+          "@tfbnw",
+          "dorothy",
+          "goldmanson"
+        ],
+        "pendingFriends": [],
+        "friends": [
+          "363405437330119",
+          "103333946827384"
+        ],
+        "publicKey": {
+          "keys": {
+            "pgp": "Pretty Good Privacy Key",
+            "readable": "Readable Key"
+          }
+        },
+        "facebook": {
+          "id": "101368983691345"
+        }
       }
-    }
-  ]
-}
+    ]
+  }
+]
 ```
 ***
 
@@ -617,69 +720,165 @@ Create a new conversation for the users provided. Message Object is sent as a JS
 | message        | Object   | The message being sent       |
 
 _message Object:_
-
 ```json
 {
 	"access_token": "UserAccessToken",
 	"message": "Hey, I can send a message to the server :^)!!",
-	"members": ["581bfe8dddb3b4fe8d6184c7"]
+	"names": [List_Of_Names],
+	"members": [List_Of_Facebook_ID]
 }
 ```
 #### Response:
 
 ```json
 Response: 201
-{
-  "_id": "581c030411270a049a33a051",
-  "conversationID": "581bfe8dddb3b4fe8d6184c7_581bfe92ddb3b4fe8d6184c8",
-  "date": "2016-11-04T03:39:48.638Z",
-  "__v": 0,
-  "message": [
-    {
-      "_id": "581c030411270a049a33a050",
-      "message": "Hey, I can send a message to the server :^)!!",
-      "from": "Aaron Turner",
-      "date": "2016-11-04T03:39:48.638Z",
-      "__v": 0
-    }
-  ],
-  "members": [
-    {
-      "_id": "581bfe8dddb3b4fe8d6184c7",
-      "name": "Kumin In",
-      "email": "example@example.com",
-      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
-      "__v": 2,
-      "keywords": [
-        "example",
-        "@example",
-        "com",
-        "kumin"
-      ],
-      "pendingFriends": [],
-      "friends": [],
-      "facebook": {
-        "id": "FacebookId"
+[
+  {
+    "_id": "5844c5b3aa109f230ea416de",
+    "conversationID": "58448f921edb751c5ff4dd1b_584490541edb751c5ff4dd1c_5844c39b7ee7e822d4d5414f",
+    "date": "2016-12-05T01:42:12.289Z",
+    "__v": 2,
+    "messages": [
+      {
+        "_id": "5844c5b3aa109f230ea416df",
+        "message": [
+          {
+            "_id": "5844c5b3aa109f230ea416db",
+            "message": "{\"messageText\":\"U2FsdGVkX181/XMfO0sZDDVwTSs56jSZuDkwexcUSvk=\",\"messageHmac\":\"b760f1ddde1bd50c229f931c312ce6d9cd944dd4aa7b49626ae1ac222721ec8c\"}",
+            "from": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "date": "2016-12-05T01:41:07.170Z",
+            "issuedTo": {
+              "_id": "58448f921edb751c5ff4dd1b",
+              "name": "Aaron Turner",
+              "profilePhotoURL": "graph.facebook.com/363405437330119/picture"
+            },
+            "messageKey": "message key for issuedTo.name",
+            "__v": 0
+          },
+          {
+            "_id": "5844c5b3aa109f230ea416dc",
+            "message": "{\"messageText\":\"U2FsdGVkX19geAUJQiAVtstzQ75LcC/0ncCaeMZWTfg=\",\"messageHmac\":\"9e542b1c428d1ef14cf52eb2a6fdf7eb378ab601eb8462ac7513857564c445c2\"}",
+            "from": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "date": "2016-12-05T01:41:07.170Z",
+            "issuedTo": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "messageKey": "message key for issuedTo.name",
+            "__v": 0
+          },
+          {
+            "_id": "5844c5b3aa109f230ea416dd",
+            "message": "{\"messageText\":\"U2FsdGVkX1+PImcjXxLUKS1AeHttLe3kdQtRmYVkGCY=\",\"messageHmac\":\"e67936855b3cbd1bc7b820fe83c02f6ba7d12a63ec2ceb49ca2e4a0d6818773e\"}",
+            "from": {
+              "_id": "584490541edb751c5ff4dd1c",
+              "name": "Shush Tester",
+              "profilePhotoURL": "graph.facebook.com/103333946827384/picture"
+            },
+            "date": "2016-12-05T01:41:07.170Z",
+            "issuedTo": {
+              "_id": "5844c39b7ee7e822d4d5414f",
+              "name": "Dorothy Goldmanson",
+              "profilePhotoURL": "graph.facebook.com/101368983691345/picture"
+            },
+            "messageKey": "message key for issuedTo.name",
+            "__v": 0
+          }
+        ]
       }
-    },
-    {
-      "_id": "581bfe92ddb3b4fe8d6184c8",
-      "name": "Aaron Turner",
-      "email": "",
-      "profilePhotoURL": "graph.facebook.com/FacebookId/picture",
-      "__v": 5,
-      "keywords": [
-        "aaron",
-        "turner"
-      ],
-      "pendingFriends": [],
-      "friends": [],
-      "facebook": {
-        "id": "FacebookId"
+    ],
+    "members": [
+      {
+        "_id": "58448f921edb751c5ff4dd1b",
+        "name": "Aaron Turner",
+        "email": "",
+        "profilePhotoURL": "graph.facebook.com/363405437330119/picture",
+        "__v": 7,
+        "keywords": [
+          "aaron",
+          "turner"
+        ],
+        "pendingFriends": [],
+        "friends": [
+          "103333946827384",
+          "10209053747955912",
+          "101368983691345"
+        ],
+        "publicKey": {
+          "keys": {
+            "pgp": "Pretty Good Privacy Key",
+            "readable": "Readable Key"
+          }
+        },
+        "facebook": {
+          "id": "363405437330119"
+        }
+      },
+      {
+        "_id": "584490541edb751c5ff4dd1c",
+        "name": "Shush Tester",
+        "email": "shush_xxzudhv_tester@tfbnw.net",
+        "profilePhotoURL": "graph.facebook.com/103333946827384/picture",
+        "__v": 5,
+        "keywords": [
+          "shush_xxzudhv_tester@tfbnw",
+          "shush",
+          "tester"
+        ],
+        "pendingFriends": [],
+        "friends": [
+          "363405437330119",
+          "101368983691345"
+        ],
+        "publicKey": {
+          "keys": {
+            "pgp": "Pretty Good Privacy Key",
+            "readable": "Readable Key"
+          }
+        },
+        "facebook": {
+          "id": "103333946827384"
+        }
+      },
+      {
+        "_id": "5844c39b7ee7e822d4d5414f",
+        "name": "Dorothy Goldmanson",
+        "email": "akniajhwiv_1480898152@tfbnw.net",
+        "profilePhotoURL": "graph.facebook.com/101368983691345/picture",
+        "__v": 4,
+        "keywords": [
+          "akniajhwiv_",
+          "@tfbnw",
+          "dorothy",
+          "goldmanson"
+        ],
+        "pendingFriends": [],
+        "friends": [
+          "363405437330119",
+          "103333946827384"
+        ],
+        "publicKey": {
+          "keys": {
+            "pgp": "Pretty Good Privacy Key",
+            "readable": "Readable Key"
+          }
+        },
+        "facebook": {
+          "id": "101368983691345"
+        }
       }
-    }
-  ]
-}
+    ]
+  }
+]
 ```
 
 ## Postman Test Images
