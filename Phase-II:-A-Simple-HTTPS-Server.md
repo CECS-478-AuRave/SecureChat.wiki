@@ -64,21 +64,32 @@ Retrieves the user information based on the Facebook ID.
 ```json
 Response: 200
 {
-  "_id": "581bfe8dddb3b4fe8d6184c7",
-  "name": "Kumin In",
-  "email": "abc@example.com",
-  "profilePhotoURL": "graph.facebook.com/facebookId/picture",
-  "__v": 0,
-  "keywords": [
-    "abc",
-    "@example",
-    "com",
-    "kumin"
-  ],
-  "pendingFriends": [],
-  "friends": [],
-  "facebook": {
-    "id": "facebookId"
+  "Session": "True",
+  "user": {
+    "_id": "5844c20d7ee7e822d4d5414e",
+    "name": "Kumin In",
+    "email": "example@example.com",
+    "profilePhotoURL": "graph.facebook.com/Kumin_facebook_id/picture",
+    "__v": 1,
+    "keywords": [
+      "example",
+      "@example",
+      "com",
+      "kumin"
+    ],
+    "pendingFriends": [],
+    "friends": [
+      "friend_facebook_id"
+    ],
+    "publicKey": {
+      "keys": {
+        "pgp": "Pretty Good Privacy Key",
+        "readable": "Readable Key"
+      }
+    },
+    "facebook": {
+      "id": "Kumin_facebook_id"
+    }
   }
 }
 ```
@@ -87,13 +98,66 @@ Response: 200
 
 ### Get public key for a user.
 
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+
 `GET /api/v1/user/:id/publicKey`
 
+```json
+response 200
+{
+  "publicKey": "Pretty Good Privacy Key",
+  "readableKey": "Readable Key"
+}
+```
 ***
 
 ### Update existing public key for the user.
 
 `PUT /api/v1/user/publicKey`
+
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+| id         | String   | A User's facebook ID         |
+| publicKey  | String   | A User's PGP Key             |
+
+#### Response:
+```json
+Response: 201
+{
+  "Session": "True",
+  "user": {
+    "_id": "5844c20d7ee7e822d4d5414e",
+    "name": "Kumin In",
+    "email": "example@example.com",
+    "profilePhotoURL": "graph.facebook.com/Kumin_facebook_id/picture",
+    "__v": 1,
+    "keywords": [
+      "example",
+      "@example",
+      "com",
+      "kumin"
+    ],
+    "pendingFriends": [],
+    "friends": [
+      "friend_facebook_id"
+    ],
+    "publicKey": {
+      "keys": {
+        "pgp": "Pretty Good Privacy Key",
+        "readable": "Readable Key"
+      }
+    },
+    "facebook": {
+      "id": "Kumin_facebook_id"
+    }
+  }
+}
+```
 
 ***
 
