@@ -161,6 +161,71 @@ Response: 201
 
 ***
 
+### Get user's pending friends and friends
+
+`GET /api/v1/user/friend/get`
+
+Gets the list of friends and pending friends for the user.
+
+#### Parameters:
+| **Name**   | **Type** | **Description**              |
+|:----------:|:--------:|:----------------------------:|
+|access_token| String   | User's facebook access token |
+
+#### Response:
+```json
+Response: 200
+{
+  "friends": [
+    {
+      "_id": "584490541edb751c5ff4dd1c",
+      "name": "Shush Tester",
+      "profilePhotoURL": "graph.facebook.com/facebookid/picture",
+      "publicKey": {
+        "keys": {
+          "pgp": "PGP KEY",
+          "readable": "Readable Key"
+        }
+      },
+      "facebook": {
+        "id": "facebookid"
+      }
+    },
+    {
+      "_id": "5844c20d7ee7e822d4d5414e",
+      "name": "Kumin In",
+      "profilePhotoURL": "graph.facebook.com/facebookid/picture",
+      "publicKey": {
+        "keys": {
+          "pgp": "PGP KEY",
+          "readable": "Readable Key"
+        }
+      },
+      "facebook": {
+        "id": "facebookid"
+      }
+    }
+   ]
+  "pendingFriends": [
+    {
+      "_id": "5844c39b7ee7e822d4d5414f",
+      "name": "Dorothy Goldmanson",
+      "profilePhotoURL": "graph.facebook.com/facebookid/picture",
+      "publicKey": {
+        "keys": {
+          "pgp": "PGP KEY",
+          "readable": "Readable Key"
+        }
+      },
+      "facebook": {
+        "id": "facebookid"
+      }
+    }
+  ]
+}
+```
+***
+
 ### Accept pending friend request
 
 `PUT /api/v1/user/friend/accept`
